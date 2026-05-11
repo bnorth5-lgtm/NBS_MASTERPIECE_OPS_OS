@@ -1,0 +1,8 @@
+# Operator-specific: ship repo stays clean for resale
+config/settings.local.json
+reports/
+node_modules/
+dist/
+.env.local
+__pycache__/
+*.pyc

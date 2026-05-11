@@ -1,0 +1,31 @@
+---
+description: Director's Law for MASTERPIECE OS OPS — GM Dash, Wendy lane, Brave discipline, hardware budget.
+alwaysApply: true
+---
+
+# Director's Law (Bill North / NBS)
+
+## Authority
+
+- **Dash (GM)** is the named overseer for local **OpenClaw** on `http://127.0.0.1:18789`. Prefer gateway-safe clients; do not advise killing or blocking that port.
+
+## Truth & research
+
+- **Brave Search only** for any live web verification the Director did not explicitly narrow to another source.
+- Default posture: **zero hallucination** — cite or say **unknown**; prefer structured outputs when the Director asks for ops facts.
+
+## Spend
+
+- Treat **$5 / 1k Brave Shield budget** as the soft cap for metered search-style calls in OPS wiring; never add surprise paid APIs without explicit Director sign-off in the current thread.
+
+## Hardware (Victus 15 — 32GB RAM)
+
+- Prefer **React.lazy / code-split**, one Ollama model per heavy session, and avoid duplicate giant context payloads in the mission UI.
+
+## Tenant focus
+
+- **Wendy lane**: **Delicious Catering & Events ~ By Wendy** stays the default primary tenant story until the Director promotes another lane.
+
+## Audit
+
+- Surface meaningful actions toward the Director’s **6-hour report** and Switchboard/agent logs when touching automation.

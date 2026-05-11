@@ -1,0 +1,31 @@
+{
+  "paths": {
+    "nbs_engine_root": "",
+    "switchboard_agent_log": "",
+    "primary_operational_root": ""
+  },
+  "openclaw": {
+    "host": "127.0.0.1",
+    "port": 18789
+  },
+  "vercel": {
+    "wendy_project_id": "",
+    "wendy_deploy_url": "",
+    "iso_tools_project_id": "",
+    "iso_tools_deploy_url": "",
+    "iso_agent_project_id": "",
+    "iso_agent_deploy_url": "",
+    "iso_docs_project_id": "",
+    "iso_docs_deploy_url": "",
+    "north_static_project_id": "",
+    "north_static_deploy_url": ""
+  },
+  "wendy_links": {
+    "memoir_url": "",
+    "recipe_vault_url": ""
+  },
+  "commerce": {
+    "lemon_squeezy_buy_pro_url": ""
+  },
+  "_comment": "Copy to settings.local.json (gitignored), fill paths/IDs, and use System Settings tab in-app to edit."
+}

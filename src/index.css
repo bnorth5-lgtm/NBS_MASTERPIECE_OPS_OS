@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  /* Full sticky Victus telemetry stack; overwritten in px via ResizeObserver. */
+  --ops-header-height: 6rem;
+}
